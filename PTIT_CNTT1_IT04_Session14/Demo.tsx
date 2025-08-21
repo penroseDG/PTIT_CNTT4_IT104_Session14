@@ -13,7 +13,7 @@ export default class Demo extends Component <object, User> {
    constructor(props:{}){
     super(props);
     this.state={
-        fullName:"Hong van"
+        fullName:"Ducvip vcl "
     }
    }
    //lay API , render du lieu
@@ -21,10 +21,10 @@ export default class Demo extends Component <object, User> {
     console.log("compinnent dissmount dc goi");    
    }
    changeName=()=>{
-    this.setState({fullName:"Ngoc Linh"})
+    this.setState({fullName:"Huyen Trang"})
    }
 
-   //tap trung chinh 3 phuong thuc owr giai doan 2:Update
+   //tap trung chinh 3 phuong thuc o giai doan 2:Update
    shouldComponentUpdate(nextProps: object, nextState: Readonly<User>, nextContext: any): boolean {
        console.log("ShouldComponetnUpdate dc goi")
        return true;
@@ -54,3 +54,4 @@ export default class Demo extends Component <object, User> {
     )
   }
 }
+
