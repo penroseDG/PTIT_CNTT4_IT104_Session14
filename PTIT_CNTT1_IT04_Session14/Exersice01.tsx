@@ -13,7 +13,7 @@ export default class Exercise01 extends Component <object, User> {
    constructor(props:{}){
     super(props);
     this.state={
-        fullName:"Ngoc Linh"
+        fullName:"HuyemTrang"
     }
    }
 
@@ -36,3 +36,4 @@ export default class Exercise01 extends Component <object, User> {
     )
   }
 }
+
